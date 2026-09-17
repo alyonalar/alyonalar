@@ -4,6 +4,7 @@
 
 ## Проекты
 
+- [Medical App Manual Testing](https://github.com/alyonalar/medical-app-manual-testing) — ручное тестирование медицинского веб-приложения: тест-план, 115 тест-кейсов, чек-листы, API-проверки и 48 баг-репортов.
 - [Engineering Portfolio](https://github.com/alyonalar/engineering-portfolio) — навигация по Python-проектам и QA-материалам.
 - [Telegram Support Knowledge System](https://github.com/alyonalar/telegram-support-knowledge-system) — база знаний и поддержка пользователей через Telegram.
 - [Anti-Leak Education Platform](https://github.com/alyonalar/anti-leak-education-platform) — персонализированная выдача DOCX и анализ возможных утечек.
