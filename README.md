@@ -1,21 +1,27 @@
-# Alyona Larkova
+# Алёна Ларькова
 
-Мой основной фокус — Python backend и QA. В самостоятельных проектах я разрабатываю API, Telegram-ботов и сервисы обработки документов, работаю с базами данных, миграциями, фоновыми задачами и тестами. Некоторые из этих решений использую при проведении обучающих курсов для студентов медицинских вузов.
+**Mobile QA · Android и iOS**
 
-## Проекты
+Тестирую мобильное приложение в финтехе: проверяю новые функции, API и исправления, провожу смоук и регресс перед релизами. Пишу тест-кейсы и чек-листы, разбираю обращения техподдержки по логам и сетевым запросам.
 
-- [Medical App Manual Testing](https://github.com/alyonalar/medical-app-manual-testing) — ручное тестирование медицинского веб-приложения: тест-план, 115 тест-кейсов, чек-листы, API-проверки и 48 баг-репортов.
-- [Engineering Portfolio](https://github.com/alyonalar/engineering-portfolio) — навигация по Python-проектам и QA-материалам.
-- [Telegram Support Knowledge System](https://github.com/alyonalar/telegram-support-knowledge-system) — база знаний и поддержка пользователей через Telegram.
-- [Anti-Leak Education Platform](https://github.com/alyonalar/anti-leak-education-platform) — персонализированная выдача DOCX и анализ возможных утечек.
-- [Document Intelligence Platform](https://github.com/alyonalar/document-intelligence-platform) — локальный поиск, сравнение и извлечение данных из документов.
+Развиваюсь в мобильном тестировании и постепенно осваиваю автоматизацию. Здесь собраны личные и учебные QA-материалы.
 
-## Основной стек
+## Что посмотреть
 
-Python 3.12, FastAPI, PostgreSQL, SQLAlchemy, SQLModel, Alembic, Redis, Celery, aiogram, Docker, pytest.
+- [Ручное тестирование медицинского веб-приложения](https://github.com/alyonalar/medical-app-manual-testing) — тест-план, тест-кейсы, чек-листы, проверки API, баг-репорты и отчёт о тестировании.
+- [Примеры QA-практики](https://github.com/alyonalar/engineering-portfolio) — Postman-коллекция, тестирование Telegram-бота и разбор логов.
+
+## Инструменты
+
+- **Мобильное тестирование:** Android Studio, Xcode, Charles Proxy, Firebase Crashlytics.
+- **Тесты и задачи:** Allure TestOps, YouTrack.
+- **API и данные:** Postman, HTTP/HTTPS, REST, JSON, базовый SQL.
+- **Дополнительно:** Git, Chrome DevTools, Python и pytest в личных проектах.
+
+## Обучение
+
+Microsoft Junior QA/Software Tester Specialization, Coursera, 2026.
 
 ## Резюме
 
-- [PDF](resume.pdf)
-- [DOCX](resume.docx)
-- [Markdown](resume.md)
+[Резюме Mobile QA](resume.md)
