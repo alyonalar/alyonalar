@@ -25,4 +25,6 @@ Microsoft Junior QA/Software Tester Specialization, Coursera, 2026.
 
 ## Резюме
 
-[Резюме QA Engineer](resume.md)
+- [PDF](resume.pdf)
+- [DOCX](resume.docx)
+- [Текстовая версия](resume.md)
