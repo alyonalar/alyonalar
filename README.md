@@ -13,7 +13,7 @@
 
 ## Инструменты
 
-- **Веб и API:** Chrome DevTools, Postman, Charles Proxy, HTTP/HTTPS, REST, JSON.
+- **Веб и API:** DevTools, Postman, Charles Proxy, HTTP/HTTPS, REST, JSON.
 - **Мобильное тестирование:** Android Studio, Xcode, Firebase Crashlytics.
 - **Тесты и задачи:** Allure TestOps, YouTrack.
 - **Данные и контроль версий:** базовый SQL, PostgreSQL, SQLite, Git.
